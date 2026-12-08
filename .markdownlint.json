@@ -1,0 +1,16 @@
+{
+  "default": true,
+  "MD013": true,
+  "MD024": { "siblings_only": true },
+  "MD025": true,
+  "MD026": { "punctuation": ".,;:" },
+  "MD033": false,
+  "MD034": false,
+  "MD036": false,
+  "MD040": false,
+  "MD041": false,
+  "MD045": true,
+  "MD046": true,
+  "MD051": false,
+  "MD060": true
+}
